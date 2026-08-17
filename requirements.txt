@@ -1,0 +1,7 @@
+# macOS / Linux, or Windows without hardware acceleration:
+foundry-local-sdk>=1.1.0
+# On Windows, if you want hardware acceleration (GPU/NPU), remove the line
+# above and use this instead (do not install both at the same time):
+# foundry-local-sdk-winml>=1.1.0
+
+numpy>=1.26.0
